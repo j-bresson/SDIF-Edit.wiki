@@ -1,6 +1,3 @@
-
-# SDIF files
-
 SDIF files typically contain one or several streams of sound or signal description matrices encapsulated in time-tagged blocks called _frames_, and identified by _signatures_ (corresponding to types). Type signatures allow applications to make selections and processes on data in a file or SDIF stream based on these types.
 The format includes standard specifications for the most commonly used descriptions (spectral envelopes, transfer functions, filters, resonances, FFT, fundamental frequency estimation, energy, additive modeling, voiced/unvoiced decision, markers, etc.) but allows users to extend these types (new description fields) or create them for new or customized uses.
 
