@@ -57,7 +57,7 @@ The **X-Parameter** button is used to select one of the data fields as the absci
 
 The **Time Selection** zone and cursor allow to select a more or less precise time zone from the data set and to move it (see Time selection).
 
-
+***
 ### Data visualization area
 
 The main part of the SDIF-Edit window is dedicated to 3D data visualization. 
