@@ -1,13 +1,4 @@
 
-
-# Run
-
-Form a command-line Terminal, just type:
-
-```
-./SDIF-Edit /<path-to-file>/<filename>.sdif
-```
-
 # Step 1 — Select data in the file
 
 <img src="./images/matrix-selection.jpg" width="400pt" align="right">
