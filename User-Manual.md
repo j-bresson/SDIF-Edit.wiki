@@ -30,7 +30,6 @@ SDIF-Edit considers for data visualization the evolution of an SDIF matrix over 
 
 
 When the application is opened, a window proposes the different streams and matrices listed in the opened SDIF file (Note that it often happens that only one matrix stream is contained in the file.)
-
 Choose a matrix with the up and down arrows or with the mouse, validate the selection (select or Enter button).
 
 It is then possible to return to this menu at any time to select another matrix (see part 3 - Viewer Controls).
@@ -38,7 +37,9 @@ It is then possible to return to this menu at any time to select another matrix 
 # Step 2 — View the data
 
 <img src="./images/sdifedit.png" width="600pt" align="left">
-<br>
+
+
+***
 
 ### User Interface Controls
 
@@ -56,6 +57,8 @@ The **ViewPoints** button opens a custom viewpoint management window (see Views)
 
 The **Init view** button resets the camera to its initial position.
 
+***
+
 #### Right-hand area
 
 ##### SETTINGS Zone
@@ -64,26 +67,27 @@ The **Settings +/-** button is used to display/hide the "settings" area of the i
 
 This part of the interface contains the commands for viewing/browsing in the data:
   - **Speed:** determines the speed at which the camera moves (see Movements).
-  - **Moving Mode:** Determines the movement mode (absolute / "free" / or centered on a point) (see Movements).
-The xxx Scale : commands are used to adjust the scales of the various parameters and time (see Scaling).
-Color" button: opens a color adjustment window (see part 6.2 - Colors). 
-The "Grid/Lines" button allows you to choose to observe the data in the form of a grid or a series of curves.
-The "Audio" button opens the audio options management window (see part 7.3 - Audio).
-
-
+  - **Moving Mode:** determines the movement mode (absolute / "free" / or centered on a point) (see Movements).
+  - **_xxx_ Scale:** adjust the scales of the various parameters and time (see Scaling).
+  - **Color:**: opens a color adjustment window (see part 6.2 - Colors). 
+  - **Grid/Lines:** choose to observe the data in the form of a grid or a series of curves.
+  - **Audio:** opens the audio options management window -- currently nor working :(
 
 ##### EDIT Zone
+
 The **Edit +/-** button is used to display/hide the "Edit" area of the interface.
 
-This part of the interface contains the commands for editing data. The editing parameters offer the possibility to determine an editing area around a given point, to choose an editing precision, as well as the editing modes and profiles (see part 8 - Editing).
+This part of the interface contains the commands for editing data. The editing parameters offer the possibility to determine an editing area around a given point, to choose an editing precision, as well as the editing modes and profiles (see Editing).
 
-The data field buttons allow you to choose, among the fields of the SDIF matrix (the columns), the one you wish to observe (ordinate representation) and on which the editing operations will be carried out (see part 4.1 - Description parameters). They also indicate the values of all fields for a given point.
+#### Bottom area (right to left)
 
-The "Current point info" part gives the position (time and number of the element, i.e. line number in the SDIF matrix) of the selected point (see part 3.2 - Data visualization).
+The _field_ buttons at the right allow you to choose, among the fields of the SDIF matrix (or columns), the one you wish to observe (ordinate representation) and on which the editing operations will be carried out (see Description parameters). They also indicate the values of all fields for a given point.
 
-The "2D View" button opens a window for viewing the data in two cross-sections (see part 7.2 - Cross views) at the selected point in the data.
+The _Current point info_ zone gives the position (time and number of the element, i.e. line number in the SDIF matrix) of the selected point (see Data visualization).
 
-The "Sonagram" button opens a window for viewing the data as a sonogram (see part 7.1 - Sonogram).
+The **2D View** button opens a window for viewing the data in two cross-sections (see Cross views) at the selected point in the data.
+
+The **Sonagram** button opens a window for viewing the data as a sonogram (see Sonogram).
 
 The "scroller" of reduction in x makes it possible to lighten the visualization by reducing the number the elements.
 
@@ -103,3 +107,7 @@ It is important to note the possibility of selecting a point, by clicking on it 
 
 The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section Editing), and used as a reference for cross-sectional views (see Cross-views), and moves (see Movements).
 
+
+***
+
+***
