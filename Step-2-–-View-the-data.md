@@ -41,6 +41,7 @@ The **Edit +/-** button is used to display/hide the "Edit" area of the interface
 
 This part of the interface contains the commands for editing data. The editing parameters offer the possibility to determine an editing area around a given point, to choose an editing precision, as well as the editing modes and profiles (see Editing).
 
+***
 #### Bottom area (right to left)
 
 The _field_ buttons at the right allow you to choose, among the fields of the SDIF matrix (or columns), the one you wish to observe (ordinate representation) and on which the editing operations will be carried out (see Description parameters). They also indicate the values of all fields for a given point.
