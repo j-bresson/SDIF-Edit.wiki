@@ -37,22 +37,26 @@ It is then possible to return to this menu at any time to select another matrix 
 
 # Step 2 — View the data
 
-<img src="./images/sdifedit.png" width="400pt" align="right">
+<img src="./images/sdifedit.png" width="400pt" align="left">
 
 
 ### User Interface Controls
 
-The _File Map_ button returns you to the matrix selection window (see Step 1). 
+##### Top area:
 
-**Note:** any changes made to the data will be lost if you do not save before leaving the current matrix.
+The **File Map** button returns you to the matrix selection window (see Step 1). 
 
-The button _Save_ saves the modifications carried out on the matrix during visualization.
+_Note: any changes made to the data will be lost if you do not save before leaving the current matrix._
+
+The button **Save** saves the modifications carried out on the matrix during visualization.
 
 A text label identifies the data indicating the SDIF signature and the name of the displayed matrix. 
 
-The _ViewPoints_ button opens a custom viewpoint management window (see Views).
+The **ViewPoints** button opens a custom viewpoint management window (see Views).
 
-The _Init view_ button resets the camera to its initial position.
+The **Init view** button resets the camera to its initial position.
+
+##### Right-hand area
 
 The "Settings +/-" button is used to display/hide the "settings" area of the interface.
 
@@ -83,4 +87,16 @@ The "scroller" of reduction in x makes it possible to lighten the visualization 
 The "X-Parameter" button is used to select one of the data fields as the abscissa for data observation (see part 4.1 - Description parameters). By default, we observe the data with lines (elements) of the matrix in this dimension.
 
 The "Time Selection" part allows you to select a more or less precise time zone from the data set and to move it (see part 6.3 - Time selection).
+
+
+### Data visualization area
+
+The main part of the SDIF-Edit window is dedicated to 3D data visualization. 
+The navigation in this part is done using the keys of the keyboard or the mouse according to detailed modalities in the next section.
+
+<img src="./images/ptselect.jpg" align="right">
+
+It is important to note the possibility of selecting a point, by clicking on it with the mouse. This point is then represented by a white sphere (see Figure). It can then be moved through the data using the **CTRL key + the directional arrows**. The **up** and **down** keys move it in the SDIF frames, i.e. in time; the **left** and **right** keys move it orthogonally, i.e. through the different elements of the same frame.
+
+The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section Editing), and used as a reference for cross-sectional views (see Cross-views), and moves (see Movements).
 
