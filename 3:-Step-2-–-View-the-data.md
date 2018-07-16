@@ -1,5 +1,5 @@
 
-<img src="./images/sdifedit.png" width="600pt">
+<img src="./images/sdifedit.png">
 
 ***
 
