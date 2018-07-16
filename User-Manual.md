@@ -94,7 +94,7 @@ The "Time Selection" part allows you to select a more or less precise time zone 
 The main part of the SDIF-Edit window is dedicated to 3D data visualization. 
 The navigation in this part is done using the keys of the keyboard or the mouse according to detailed modalities in the next section.
 
-<img src="./images/ptselect.jpg" align="left">
+<img src="./images/ptselect.jpg" align="right">
 
 It is important to note the possibility of selecting a point, by clicking on it with the mouse. This point is then represented by a white sphere (see Figure). It can then be moved through the data using the **CTRL key + the directional arrows**. The **up** and **down** keys move it in the SDIF frames, i.e. in time; the **left** and **right** keys move it orthogonally, i.e. through the different elements of the same frame.
 
