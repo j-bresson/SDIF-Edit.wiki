@@ -36,7 +36,7 @@ It is then possible to return to this menu at any time to select another matrix 
 
 # Step 2 — View the data
 
-<img src="./images/sdifedit.png" width="600pt" align="left">
+<img src="./images/sdifedit.png" width="600pt">
 
 
 ***
