@@ -53,9 +53,9 @@ The **Sonagram** button opens a window for viewing the data as a sonogram (see S
 
 The "scroller" of reduction in x makes it possible to lighten the visualization by reducing the number the elements.
 
-The "X-Parameter" button is used to select one of the data fields as the abscissa for data observation (see part 4.1 - Description parameters). By default, we observe the data with lines (elements) of the matrix in this dimension.
+The **X-Parameter** button is used to select one of the data fields as the abscissa for data observation (see Description parameters). By default, we observe the data with lines (elements) of the matrix in this dimension.
 
-The "Time Selection" part allows you to select a more or less precise time zone from the data set and to move it (see part 6.3 - Time selection).
+The **Time Selection** zone and cursor allow to select a more or less precise time zone from the data set and to move it (see Time selection).
 
 
 ### Data visualization area
@@ -69,7 +69,3 @@ It is important to note the possibility of selecting a point, by clicking on it 
 
 The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section Editing), and used as a reference for cross-sectional views (see Cross-views), and moves (see Movements).
 
-
-***
-
-***
