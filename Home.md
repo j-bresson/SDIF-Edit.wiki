@@ -1,4 +1,7 @@
+# SDIF-Edit User Manual
+
+SDIF-Edit is a tool for visualizing files in the SDIF format. 
 
 <center>
-<img src="./images/sdif-edit-1.png" width="600pt" align="middle">
+<img src="./images/sdifedit.jpg" width="600pt" align="middle">
 </center>
