@@ -38,11 +38,11 @@ It is then possible to return to this menu at any time to select another matrix 
 # Step 2 — View the data
 
 <img src="./images/sdifedit.png" width="600pt" align="left">
-
+<br>
 
 ### User Interface Controls
 
-##### Top area:
+#### Top area:
 
 The **File Map** button returns you to the matrix selection window (see Step 1). 
 
@@ -56,22 +56,25 @@ The **ViewPoints** button opens a custom viewpoint management window (see Views)
 
 The **Init view** button resets the camera to its initial position.
 
-##### Right-hand area
+#### Right-hand area
 
-The "Settings +/-" button is used to display/hide the "settings" area of the interface.
+##### SETTINGS Zone
 
-SETTINGS Zone
+The **Settings +/-** button is used to display/hide the "settings" area of the interface.
+
 This part of the interface contains the commands for viewing/browsing in the data:
-Speed: determines the speed at which the camera moves (see part 5.1 - Movements).
-Moving Mode: Determines the movement mode (absolute - "free" - or centered on a point) (see part 5.1 - Movements).
-The xxx Scale : commands are used to adjust the scales of the various parameters and time (see bet 6.1 - Scaling).
+  - **Speed:** determines the speed at which the camera moves (see Movements).
+  - **Moving Mode:** Determines the movement mode (absolute / "free" / or centered on a point) (see Movements).
+The xxx Scale : commands are used to adjust the scales of the various parameters and time (see Scaling).
 Color" button: opens a color adjustment window (see part 6.2 - Colors). 
 The "Grid/Lines" button allows you to choose to observe the data in the form of a grid or a series of curves.
 The "Audio" button opens the audio options management window (see part 7.3 - Audio).
 
-The "Edit +/-" button is used to display/hide the "Edit" area of the interface.
 
-EDIT" Zone
+
+##### EDIT Zone
+The **Edit +/-** button is used to display/hide the "Edit" area of the interface.
+
 This part of the interface contains the commands for editing data. The editing parameters offer the possibility to determine an editing area around a given point, to choose an editing precision, as well as the editing modes and profiles (see part 8 - Editing).
 
 The data field buttons allow you to choose, among the fields of the SDIF matrix (the columns), the one you wish to observe (ordinate representation) and on which the editing operations will be carried out (see part 4.1 - Description parameters). They also indicate the values of all fields for a given point.
