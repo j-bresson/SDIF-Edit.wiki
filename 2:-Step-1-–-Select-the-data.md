@@ -1,5 +1,5 @@
 
-<img src="./images/matrix-selection.jpg" width="400pt" align="right">
+<img src="./images/matrix-selection.jpg" width="400pt" align="right" alt="Presentation of the \"file map\" for matrix selection">
 
 In SDIF format, data is organized into matrix streams, encapsulated in frames. Each frame is determined by a type and a date, and contains one or more data matrices. A stream is a succession of frames of the same type representing the evolution of a certain number of description parameters over time. 
 An SDIF file can contain several data streams. These are in principle identified by a Stream ID (it can however happen to find several streams, i.e. series of frames of different types, with the same streamID).
