@@ -47,9 +47,9 @@ This part of the interface contains the commands for editing data. The editing p
 
 * The _Current point info_ zone gives the position (time and number of the element, i.e. line number in the SDIF matrix) of the selected point (see [Data visualization](./3:-Step-2-%E2%80%93-View-the-data#data-visualization-area)).
 
-* The **2D View** button opens a window for viewing the data in two cross-sections (see [Cross views]()) at the selected point in the data.
+* The **2D View** button opens a window for viewing the data in two cross-sections (see [Slice views](./7:-Alternative-representations#slice-views)) at the selected point in the data.
 
-* The **Sonagram** button opens a window for viewing the data as a sonogram (see [Sonogram]()).
+* The **Sonagram** button opens a window for viewing the data as a sonogram (see [Sonogram](./7:-Alternative-representations#sonogram)).
 
 * The "scroller" of reduction in x makes it possible to lighten the visualization by reducing the number the elements.
 
@@ -67,4 +67,4 @@ The navigation in this part is done using the keys of the keyboard or the mouse 
 
 It is important to note the possibility of selecting a point, by clicking on it with the mouse. This point is then represented by a white sphere (see Figure). It can then be moved through the data using the **CTRL key + the directional arrows**. The **up** and **down** keys move it in the SDIF frames, i.e. in time; the **left** and **right** keys move it orthogonally, i.e. through the different elements of the same frame.
 
-The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section [Editing]()), and used as a reference for cross-sectional views (see [Cross-views]()), and moves (see [Movements](./5:-Movements-and-camera#movements)).
+The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section [Editing]()), and used as a reference for cross-sectional views (see [Slice views](./7:-Alternative-representations#slice-views)), and moves (see [Movements](./5:-Movements-and-camera#movements)).
