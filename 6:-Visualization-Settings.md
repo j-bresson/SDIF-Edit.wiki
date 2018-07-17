@@ -11,9 +11,9 @@ We will note in particular the time scales, and the various parameters, adjustab
 
 ### Colors
 
-Color settings can also enrich the representation. The Color button opens the color adjustment window.
+Color settings can also enrich the representation. The **Color** button opens the color adjustment window.
 
-<img src="./images/colors.png" align="right" width=260>
+<img src="./images/colors.png" align="right" width=300>
 
 This window allows you to choose a parameter whose color will depend on the points represented. By default, this is the same as the field selected on the viewer, but choosing another parameter will add a dimension to the representation.
 
@@ -24,11 +24,6 @@ After making the desired settings click Apply to observe the changes on the view
 
 ### Time selection 
 
-The time selection part (see Figure 10) is used to select a time portion of the data (if it has a time dimension). A preview bar gives an overview of the previewed part in relation to the whole. By selecting Begin Time or Duration, you can, by using the mouse on this bar, modify the size of this part and move it in all frames.
+<img src="./images/timeselection.png" align="right" width=220>
 
- 
-Figure 10. Time selection part.
-
-
-
-Translated with www.DeepL.com/Translator
+The time selection part is used to select a time portion of the data (if it has a time dimension). A preview bar gives an overview of the previewed part in relation to the whole. By selecting **Begin Time** or **Duration**, you can, by using the mouse on this bar, modify the size of this part and move it in the SDIF frames.
