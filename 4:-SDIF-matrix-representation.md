@@ -4,7 +4,7 @@ Typically, fields represent the different parameters of a description (e.g. freq
 
 ## Description parameters
 
-<img src="./images/fields.png" align="right">
+<img src="./images/fields.png" width=200 align="right">
 
 SDIF-Edit allows the visualization of a data field deployed according to the elements of the matrix which compose it (in one dimension) and in time (in the other dimension). The height (vertical axis) of the points, as well as its color, determine the value of this field at the moment and at the position given by each point of the matrix flow.
 The **data fields** section on the interface allows you to select this field, using the mouse or the **home** and **end** keys of the keyboard. It is this field that is then also considered in the cross-sectional views, the sonogram, and especially the data editing.
