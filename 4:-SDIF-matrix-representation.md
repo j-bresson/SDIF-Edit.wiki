@@ -25,5 +25,7 @@ The SDIF format being an open format, it is likely to contain data of very diver
 A restriction of SDIF-Edit is that all matrices of the same flow must have the same number of fields (columns). The case of matrices with a variable number of lines is supported.
 
 In case there is no time dimension, the viewer behaves in the same way but represents a 2D curve in a 3D space. The various functions are sometimes restricted but remain usable in the majority of cases.
-We find a symmetrical case in which matrices are of dimension 1, and where we follow the evolution of an element over time (see for example Figure 7).
+Matrices of dimension 1 work in a similar way, following the evolution of an element value over time (see figures below).
+
+<img src="./images/2d-1.jpg" width=300> <img src="./images/2d-2.jpg" width=300>
 
