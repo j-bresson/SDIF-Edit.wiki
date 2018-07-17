@@ -4,7 +4,7 @@ Typically, fields represent the different parameters of a description (e.g. freq
 
 ## Description parameters
 
-<img src="./images/fields.png" width=200 align="right">
+<img src="./images/fields.png" width=250 align="right">
 
 SDIF-Edit allows the visualization of a data field deployed according to the elements of the matrix which compose it (in one dimension) and in time (in the other dimension). The height (vertical axis) of the points, as well as its color, determine the value of this field at the moment and at the position given by each point of the matrix flow.
 The **data fields** section on the interface allows you to select this field, using the mouse or the **home** and **end** keys of the keyboard. It is this field that is then also considered in the cross-sectional views, the sonogram, and especially the data editing.
@@ -13,7 +13,7 @@ In addition, the values of the point selected in the data for each of the other 
 With the X-Parameter button, it is possible to observe this selected field as a function of another field in the matrix (e.g. amplitude as a function of frequency). If this second field does not follow a linear evolution, the data grid may be more or less distorted. In some cases, however, this may provide a more accurate representation of the data. It may then be appropriate to use the grid/lines button to hide this distortion.
 On the figures below the matrix is displayed according to a non-linear parameter as grid and as line.
 
-<img src="./images/xfreq.jpg" width=200> <img src="./images/lines.jpg" width=200>
+<img src="./images/xfreq.jpg" width=300> <img src="./images/lines.jpg" width=300>
 
 For an even more complete representation, it is also possible to choose a field different from the selected field for the color gradient (see Colors). 
 
