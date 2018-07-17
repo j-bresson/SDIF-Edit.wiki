@@ -16,7 +16,7 @@ On the figures below the matrix is displayed according to a non-linear parameter
 
 <img src="./images/xfreq.jpg" width=300> <img src="./images/lines.jpg" width=300>
 
-For an even more complete representation, it is also possible to choose a field different from the selected field for the color gradient (see Colors). 
+For an even more complete representation, it is also possible to choose a field different from the selected field for the color gradient (see [Colors](./6:-Visualization-Settings#colors)). 
 
 ## Data dimensions
 
