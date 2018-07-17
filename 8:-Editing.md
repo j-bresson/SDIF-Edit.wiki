@@ -1,22 +1,21 @@
+### General information
 
-8.1. General information
+SDIF-Edit can be used to edit values within existing data data frames; however, it does not allow to generate frames, SDIF matrices, or to modify their structure.
 
-SDIF-Edit is used to edit SDIF data. However, it does not allow to generate frames, SDIF matrices, or to modify their structure, but only to modify their content. 
-
-The selected field of the viewer is modified at a position determined by the selected point (see Figure 14) and with the + and - keys on the keyboard or with the mouse when the ALT key is pressed. A "step", or edit step, is calculated according to the order of magnitude of the values and can be set using the EditStep + and - buttons in the EDIT field.  
-
- 
-Figure 14. Editing a point.
+<img src="./images/editpt.jpg" align="right">
+  
+The basic editing features modify the selected field of the viewer at a position determined by the **selected point** (see figure) and with the **+** and **-** keys on the keyboard. An edit step is calculated according to the order of magnitude of the values and can be set using the **EditStep +** and **-** buttons in the _EDIT_ area.  
 
 To save the changes, use the Save button. Changes not saved before returning to the matrix selection menu or closing the viewer are lost. 
 
-It is also possible to edit data sections (2D) with the mouse on the section views window (see 7.2 - Transverse views). 
+It is also possible to edit data in 2D with the mouse on the slice view window (see [Slice views](./7:-Alternative-representations#slice-views)). 
 
-8.2. Selecting an editing surface
+### Selecting an editing surface
 
-To edit a larger area, you must determine a set of points on either side of the selected point. Use the corresponding buttons in the EDITING section (The last modified value is then also accessible via the shortcut keys F3/F4).
+<img src="./images/editarea.png" align="right">
 
-The delimited area can be displayed/hidden with the Sow Area / Hide Area button (see Figure 15).
+To edit a larger area, you must determine a set of points on either side of the selected point. Use the corresponding buttons in the _EDITING_ section (The last modified value is then also accessible via the shortcut keys **F3**/**F4**).
+The delimited area can be displayed/hidden with the **Sow Area** / **Hide Area** button.
 
 Once the editing surface is fixed, it can be moved by moving the "center" (point of origin, which is not necessarily the center in the geometric sense), or by selecting another point with the mouse.
 
