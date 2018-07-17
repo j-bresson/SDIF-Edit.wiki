@@ -8,7 +8,7 @@ SDIF-Edit considers for data visualization the evolution of an SDIF matrix over 
 
 
 When the application is opened, a window proposes the different streams and matrices listed in the opened SDIF file (Note that it often happens that only one matrix stream is contained in the file.)
-Choose a matrix with the up and down arrows or with the mouse, validate the selection (select or Enter button).
+Choose a matrix with the **up** and **down** arrows or with the mouse, validate the selection (select or **Enter** button).
 
-It is then possible to return to this menu at any time to select another matrix (see part 3 - Viewer Controls).
+It is then possible to return to this menu at any time to select another matrix (see [Viewer Controls](https://github.com/j-bresson/SDIF-Edit/wiki/3:-Step-2-%E2%80%93-View-the-data#top-area)).
 
