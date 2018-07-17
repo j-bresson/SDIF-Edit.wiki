@@ -7,7 +7,7 @@
 
 #### Top area:
 
-The **File Map** button returns you to the matrix selection window (see [Step 1 -- Select the data](https://github.com/j-bresson/SDIF-Edit/wiki/2:-Step-1-%E2%80%93-Select-the-data)). 
+The **File Map** button returns you to the matrix selection window (see [Step 1 - Select the data](https://github.com/j-bresson/SDIF-Edit/wiki/2:-Step-1-%E2%80%93-Select-the-data)). 
 
 _Note: any changes made to the data will be lost if you do not save before leaving the current matrix._
 
