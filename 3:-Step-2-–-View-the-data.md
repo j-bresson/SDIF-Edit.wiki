@@ -32,7 +32,7 @@ This part of the interface contains the commands for viewing/browsing in the dat
   - **_xxx_ Scale:** adjust the scales of the various parameters and time (see Scaling).
   - **Color:**: opens a color adjustment window (see part 6.2 - Colors). 
   - **Grid/Lines:** choose to observe the data in the form of a grid or a series of curves.
-  - **Audio:** opens the audio options management window -- currently nor working :(
+  - **Audio:** opens the audio options management window — currently nor working :(
 
 ##### EDIT Zone
 
