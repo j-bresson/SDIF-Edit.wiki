@@ -14,7 +14,7 @@ _Note: any changes made to the data will be lost if you do not save before leavi
 
 * A text label identifies the data indicating the SDIF signature and the name of the displayed matrix. 
 
-* The **ViewPoints** button opens a custom viewpoint management window (see Views).
+* The **ViewPoints** button opens a custom viewpoint management window (see [View Points](https://github.com/j-bresson/SDIF-Edit/wiki/5:-Movements-and-camera#points-of-view)).
 
 * The **Init view** button resets the camera to its initial position.
 
@@ -27,8 +27,8 @@ _Note: any changes made to the data will be lost if you do not save before leavi
 The **Settings +/-** button is used to display/hide the "settings" area of the interface.
 
 This part of the interface contains the commands for viewing/browsing in the data:
-  - **Speed:** determines the speed at which the camera moves (see Movements).
-  - **Moving Mode:** determines the movement mode (absolute / "free" / or centered on a point) (see Movements).
+  - **Speed:** determines the speed at which the camera moves (see [Movements](./5:-Movements-and-camera#movements)).
+  - **Moving Mode:** determines the movement mode (absolute / "free" / or centered on a point) (see [Movements](./5:-Movements-and-camera#movements)).
   - **_xxx_ Scale:** adjust the scales of the various parameters and time (see Scaling).
   - **Color:**: opens a color adjustment window (see part 6.2 - Colors). 
   - **Grid/Lines:** choose to observe the data in the form of a grid or a series of curves.
