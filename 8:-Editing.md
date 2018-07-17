@@ -32,17 +32,17 @@ The data in the figure below will serve as a reference for the examples of each 
 
 
 
-##### Basic 
+#### Basic 
 
 This mode modifies all the points of the surface by the value determined by the _EditStep_ factor.
 
 
-##### Model Surface 
+#### Model Surface 
 
 This mode modifies the points of the zone by applying a factor depending on the initial topology: this method makes it possible to accentuate or soften topological characteristics of the data.
 
                  
-##### Spline Surface 
+#### Spline Surface 
 
 This mode allows you to specify a 3D profile from two B-Spline curves, which will be used as a reference to modify all the points in the zone according to the modifications applied to its central point. 
 The curve editor (see figure) will be used to specify these profiles, by clicking on the **EDIT CURVE** button. This editor allows you to specify the profiles of the reference editing area. 
