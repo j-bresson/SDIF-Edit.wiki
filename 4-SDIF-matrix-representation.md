@@ -27,5 +27,5 @@ A restriction of SDIF-Edit is that all matrices of the same flow must have the s
 In case there is no time dimension, the viewer behaves in the same way but represents a 2D curve in a 3D space. The various functions are sometimes restricted but remain usable in the majority of cases.
 Matrices of dimension 1 work in a similar way, following the evolution of an element value over time (see figures below).
 
-<img src="./images/2d-1.png" width=300> <img src="./images/2d-2.png" width=300>
+<img src="./images/2d-1.png" height=300> <img src="./images/2d-2.png" height=300>
 
