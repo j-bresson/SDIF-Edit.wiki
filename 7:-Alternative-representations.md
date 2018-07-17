@@ -1,15 +1,18 @@
 
+### Sonagram
 
-7.1. Sonagram
+<img src="./images/sonogram.png" align="right">
 
-The Sonagram button displays the data as a sonogram (see Figure 11). This last represents in 2D the selected field according to the time and the parameter chosen in abscissa (see part 4.1 - Description parameters). The color symbolizes the intensity of the selected field (indicated in the sonogram title). Attention therefore, the sonogram does not take into account the parameter chosen for the color in the color selection dialog.
+The **Sonagram** button displays the data as a sonogram (see figure). 
+The sonogram represents in 2D the selected field according to the time and the parameter chosen in abscissa (see [Description parameters](./4:-SDIF-matrix-representation#description-parameters)). 
+The color symbolizes the intensity of the selected field (indicated in the sonogram title). 
+
+**Note:** => the sonogram does not take into account the parameter chosen for the color in the color selection dialog.
 
  
-Figure 11. Sonagram.
+### Slice views
 
-7.2. Transverse views
-
-The 2D Views button opens a sectional view of the data (see Figure 12). These cuts are made at the selected point in the 3D data grid, and according to the two horizontal dimensions of the representation (therefore, the field selected as a function of time for the first, and the abscissa field for the second).
+The **2D Views** button opens a sectional view of the data (see Figure 12). These cuts are made at the selected point in the 3D data grid, and according to the two horizontal dimensions of the representation (therefore, the field selected as a function of time for the first, and the abscissa field for the second).
 
  
 Figure 12. Transverse views.
