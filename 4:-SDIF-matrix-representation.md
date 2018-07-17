@@ -10,6 +10,7 @@ SDIF-Edit allows the visualization of a data field deployed according to the ele
 The **data fields** section on the interface allows you to select this field, using the mouse or the **home** and **end** keys of the keyboard. It is this field that is then also considered in the cross-sectional views, the sonogram, and especially the data editing.
 In addition, the values of the point selected in the data for each of the other fields are displayed in this part.
 
+<img src="./images/xparam.png" width=250 align="right">
 With the X-Parameter button, it is possible to observe this selected field as a function of another field in the matrix (e.g. amplitude as a function of frequency). If this second field does not follow a linear evolution, the data grid may be more or less distorted. In some cases, however, this may provide a more accurate representation of the data. It may then be appropriate to use the grid/lines button to hide this distortion.
 On the figures below the matrix is displayed according to a non-linear parameter as grid and as line.
 
