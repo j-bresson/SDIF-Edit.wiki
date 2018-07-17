@@ -38,7 +38,7 @@ This part of the interface contains the commands for viewing/browsing in the dat
 
 The **Edit +/-** button is used to display/hide the "Edit" area of the interface.
 
-This part of the interface contains the commands for editing data. The editing parameters offer the possibility to determine an editing area around a given point, to choose an editing precision, as well as the editing modes and profiles (see [Editing]()).
+This part of the interface contains the commands for editing data. The editing parameters offer the possibility to determine an editing area around a given point, to choose an editing precision, as well as the editing modes and profiles (see [Editing](./8:-Editing)).
 
 ***
 #### Bottom area (right to left)
@@ -67,4 +67,4 @@ The navigation in this part is done using the keys of the keyboard or the mouse 
 
 It is important to note the possibility of selecting a point, by clicking on it with the mouse. This point is then represented by a white sphere (see Figure). It can then be moved through the data using the **CTRL key + the directional arrows**. The **up** and **down** keys move it in the SDIF frames, i.e. in time; the **left** and **right** keys move it orthogonally, i.e. through the different elements of the same frame.
 
-The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section [Editing]()), and used as a reference for cross-sectional views (see [Slice views](./7:-Alternative-representations#slice-views)), and moves (see [Movements](./5:-Movements-and-camera#movements)).
+The values of the various fields of the description for this point and its position are indicated on the interface. It will be the center of the data area to be edited (see section [Editing](./8:-Editing)), and used as a reference for cross-sectional views (see [Slice views](./7:-Alternative-representations#slice-views)), and moves (see [Movements](./5:-Movements-and-camera#movements)).
