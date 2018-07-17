@@ -36,13 +36,13 @@ The data in the figure below will serve as a reference for the examples of each 
 
 This mode modifies all the points of the surface by the value determined by the _EditStep_ factor.
 
-<img src="./images/edit-+.png" width=300> <img src="./images/edit--.png" width=300>
+<img src="./images/edit-+.png" height=280> <img src="./images/edit--.png" height=280>
 
 #### Model Surface 
 
 This mode modifies the points of the zone by applying a factor depending on the initial topology: this method makes it possible to accentuate or soften topological characteristics of the data.
 
-<img src="./images/edit-model+.png" width=300> <img src="./images/edit-model-.png" width=300>
+<img src="./images/edit-model+.png" height=280> <img src="./images/edit-model-.png" height=280>
 
                  
 #### Spline Surface 
@@ -59,7 +59,7 @@ The degree of the curve is also a parameter on which one can play to have more o
 
 The figure below shows the effect of an edition in _Spline Surface_ mode on the previous reference data.
 
-<img src="./images/edit-spline+.png" width=300> <img src="./images/edit-spline-.png" width=300>
+<img src="./images/edit-spline+.png" height=280> <img src="./images/edit-spline-.png" height=280>
 
               
 
