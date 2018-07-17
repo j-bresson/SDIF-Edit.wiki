@@ -27,7 +27,7 @@ The orientation can be followed thanks to a 2D-referential permanently indicatin
 Particular view points can be saved. 
 The _View Points_ window opens from the button of the same name.
  
-<img src="./images/vues.png" width=300 align="right">
+<img src="./images/vues.png" width=260 align="right">
 
 The _View Points_ window presents a list of recorded viewpoints for the matrix being manipulated.
 At any time, the **Save current view point** button is used to record the current view point of the viewer (visualized field, position, scales, orientation). 
