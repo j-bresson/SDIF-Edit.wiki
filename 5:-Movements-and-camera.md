@@ -24,13 +24,15 @@ The orientation can be followed thanks to a 2D-referential permanently indicatin
 
 ### Points of view
 
-Particular points of view can be saved. The "View Points" window opens from the button of the same name.
+Particular view points can be saved. 
+The _View Points_ window opens from the button of the same name.
  
-Figure 8. Viewpoints management window.
+<img src="./images/vues.png" width=300 align="right">
 
-The View Points window (see Figure 8) presents a list of recorded viewpoints for the matrix being manipulated.
-At any time, the Save current view point button is used to record the current view point of the viewer (visualized field, position, scales, orientation). The recording will be effective if a name is given and validated by the OK or Enter button (cancel with Cancel).
-A list of points of view is compiled. Select a point of view with the mouse, and use the Go! button or the Enter key to get there. The Remove button, or backspace key, is used to remove the selected viewpoint from the list. 
+The _View Points_ window presents a list of recorded viewpoints for the matrix being manipulated.
+At any time, the **Save current view point** button is used to record the current view point of the viewer (visualized field, position, scales, orientation). 
+The recording will be effective if a name is given and validated by the **OK** or **Enter** button.
+A list of points of view is compiled. Select a point of view with the mouse, and use the **Go!** button or the **Enter** key to get there. The **Remove** button, or **backspace** key, removes the selected viewpoint from the list. 
 
-Viewpoints are saved at the same time as the rest of the data (Save button in the main window), in a separate file with the name of the SDIF file to which they are linked, and the.vpt extension. 
-When an SDIF file is moved or exchanged, it will thus be necessary, if it exists, to maintain this.vpt file at its sides so that can be read the points of view which are recorded. 
+Viewpoints are saved at the same time as the rest of the data (**Save** button in the main window), in a separate file with the name of the SDIF file to which they are linked, and the _.vpt_ extension. 
+When an SDIF file is moved or exchanged, it will thus be necessary, if it exists, to maintain this _.vpt_ file next to it so that the recorded view points can be read. 
