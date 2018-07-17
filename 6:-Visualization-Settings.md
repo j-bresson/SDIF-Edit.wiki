@@ -1,18 +1,19 @@
 
 
-Several parameters allow to observe the data according to particular configurations. SDIF-Edit being designed to read any type of data, it is sometimes necessary to make some adjustments to obtain satisfactory representations. These settings are accessible mainly from the SETTINGS area.
+Several parameters allow to observe the data using particular configurations. 
+SDIF-Edit being designed to read any type of data, it is sometimes necessary to make some adjustments to obtain satisfactory representations. 
+These settings are accessible mainly from the **SETTINGS** area.
 
-6.1. Scaling up
+### Scaling
 
-We will note in particular the time scales, and the various parameters, adjustable thanks to the corresponding commands in the SETTINGS part. These will sometimes allow to have a more precise view on too dense data, sometimes to condense the representation according to one or more of the parameters. 
+We will note in particular the time scales, and the various parameters, adjustable thanks to the corresponding commands in the **SETTINGS** area. These will sometimes allow to have a more precise view on too dense data, sometimes to condense the representation according to one or more of the parameters. 
  
 
-6.2. Colors
+### Colors
 
-Color settings can also enrich the representation. The Color button opens the color adjustment window (see Figure 9).
+Color settings can also enrich the representation. The Color button opens the color adjustment window.
 
- 
-Figure 9. Color adjustment window.
+<img src="./images/colors.png" align="right" width=260>
 
 This window allows you to choose a parameter whose color will depend on the points represented. By default, this is the same as the field selected on the viewer, but choosing another parameter will add a dimension to the representation.
 
@@ -21,7 +22,7 @@ To obtain precision in certain data areas, a bar makes it possible to set the li
 
 After making the desired settings click Apply to observe the changes on the viewer.
 
-6.3. Time selection 
+### Time selection 
 
 The time selection part (see Figure 10) is used to select a time portion of the data (if it has a time dimension). A preview bar gives an overview of the previewed part in relation to the whole. By selecting Begin Time or Duration, you can, by using the mouse on this bar, modify the size of this part and move it in all frames.
 
